@@ -15,9 +15,14 @@ Crear una base de datos local en Mysql llamada "seminario"
 
 * Paso 2
 correr los siguientes comandos
+
 > npm install
+
+> npm run dev
+
 > php artisan migrate
 
 * Paso 3 
 levantar el servidor 
+
 > php artisan serve
