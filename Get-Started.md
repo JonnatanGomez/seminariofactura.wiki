@@ -11,9 +11,11 @@ Credenciales
 * password: Holamundo123
 
 * Paso 1
+
 Crear una base de datos local en Mysql llamada "seminario"
 
 * Paso 2
+
 correr los siguientes comandos
 
 > npm install
